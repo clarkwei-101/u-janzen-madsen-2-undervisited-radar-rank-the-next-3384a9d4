@@ -1,0 +1,9 @@
+node_modules/
+.output/
+kit/
+transcripts.tar.gz
+keypair.json
+.main.ts.baseline
+!.makefun/
+!.makefun/owner.json
+!.makefun/freshness.json
